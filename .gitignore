@@ -1,0 +1,31 @@
+﻿# OS / IDE
+.DS_Store
+*.code-workspace
+.vscode/
+.idea/
+
+# Python / notebooks
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environnements
+.env
+.venv/
+venv/
+env/
+
+# Données et modèles (laisser des .gitkeep)
+projet-1-churn-prediction/data/*
+!projet-1-churn-prediction/data/.gitkeep
+projet-2-sentiment-analysis/data/*
+!projet-2-sentiment-analysis/data/.gitkeep
+projet-1-churn-prediction/models/*
+!projet-1-churn-prediction/models/.gitkeep
+
+# Sorties / exports lourds
+**/dashboard/*.pbix
+**/dashboard/*.csv
+**/dashboard/*.parquet
